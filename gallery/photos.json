@@ -1,0 +1,58 @@
+[
+  {
+    "id": "01",
+    "src": "gallery/images/01.jpg",
+    "title": "북극권의 밤",
+    "date": "2026.12",
+    "caption": "깊은 푸른 하늘 아래 켜진 트리와 불빛들"
+  },
+  {
+    "id": "02",
+    "src": "gallery/images/02.jpg",
+    "title": "호수 위 오로라",
+    "date": "2026.12",
+    "caption": "고요한 설산과 물결 위로 번진 초록빛 커튼"
+  },
+  {
+    "id": "03",
+    "src": "gallery/images/03.jpg",
+    "title": "눈 덮인 사우나 길",
+    "date": "2026.12",
+    "caption": "모자를 쓴 듯 눈을 소복이 맞은 Pajasauna 부엉이"
+  },
+  {
+    "id": "04",
+    "src": "gallery/images/04.jpg",
+    "title": "겨울 호수의 여명",
+    "date": "2026.12",
+    "caption": "옅은 분홍빛이 내려앉은 하얀 아침"
+  },
+  {
+    "id": "05",
+    "src": "gallery/images/05.jpg",
+    "title": "설원 한가운데 숲",
+    "date": "2026.12",
+    "caption": "끝없는 눈밭에 남겨진 작은 발자국 하나"
+  },
+  {
+    "id": "06",
+    "src": "gallery/images/06.jpg",
+    "title": "별이 뜬 전나무",
+    "date": "2026.12",
+    "caption": "블루아워 하늘과 따뜻한 조명 아래의 겨울 트리"
+  },
+  {
+    "id": "07",
+    "src": "gallery/images/07.jpg",
+    "title": "빛나는 순록 떼",
+    "date": "2026.12",
+    "caption": "눈 덮인 언덕 위를 힘차게 건너는 황금빛 순록들"
+  },
+  {
+    "id": "08",
+    "src": "gallery/images/08.jpg",
+    "title": "달이 뜬 겨울 길",
+    "date": "2026.12",
+    "caption": "파스텔빛 하늘과 나란히 달린 북쪽의 오후"
+  }
+]
